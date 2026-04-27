@@ -1,0 +1,47 @@
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+    text-transform: uppercase;
+}
+
+.about {
+    background-color: lightgray;
+    padding: 20px;
+    width: 500px;
+    margin: 20px auto;
+}
+
+.card {
+    border: 1px solid;
+    padding: 5px;
+    border-radius: 0.5rem;
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease-in-out; 
+}
+
+.card:hover {
+  transform: scale(1.05); 
+}
+
+h2 {
+  transition: color 0.3s ease-in-out;
+}
+
+h2:hover {
+  color: red; cursor: pointer; 
+}
